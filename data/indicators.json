@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-07",
+  "last_updated": "2026-12-10",
   "ticker_cache": {
     "2408": "2408.TW",
     "2337": "2337.TW",
@@ -46,10 +46,10 @@
           "name": "晶圓製造 / IDM",
           "summary": {
             "bull_bear": "bear",
-            "cmf_20": -0.1298,
-            "breadth_20": 0.3333,
+            "cmf_20": -0.1497,
+            "breadth_20": 0.0,
             "breadth_120": 0.0,
-            "avg_drawdown": 0.4974,
+            "avg_drawdown": 0.5226,
             "stock_count": 3
           },
           "stocks": [
@@ -58,12 +58,12 @@
               "name": "南亞科",
               "ticker": "2408.TW",
               "indicators": {
-                "close": 334.0,
-                "ma20": 334.73,
-                "ma120": 441.44,
+                "close": 314.5,
+                "ma20": 328.02,
+                "ma120": 439.98,
                 "high_1y": 543.0,
-                "drawdown": 0.3849,
-                "cmf_20": -0.1586,
+                "drawdown": 0.4208,
+                "cmf_20": -0.2072,
                 "above_ma20": false,
                 "above_ma120": false,
                 "bull_bear": "bear"
@@ -74,12 +74,12 @@
               "name": "旺宏",
               "ticker": "2337.TW",
               "indicators": {
-                "close": 66.9,
-                "ma20": 70.51,
-                "ma120": 115.03,
+                "close": 65.5,
+                "ma20": 68.91,
+                "ma120": 113.42,
                 "high_1y": 185.5,
-                "drawdown": 0.6394,
-                "cmf_20": -0.1962,
+                "drawdown": 0.6469,
+                "cmf_20": -0.1964,
                 "above_ma20": false,
                 "above_ma120": false,
                 "bull_bear": "bear"
@@ -90,13 +90,13 @@
               "name": "華邦電",
               "ticker": "2344.TW",
               "indicators": {
-                "close": 116.0,
-                "ma20": 111.78,
-                "ma120": 159.13,
+                "close": 109.0,
+                "ma20": 109.45,
+                "ma120": 157.8,
                 "high_1y": 217.98,
-                "drawdown": 0.4678,
-                "cmf_20": -0.0346,
-                "above_ma20": true,
+                "drawdown": 0.5,
+                "cmf_20": -0.0456,
+                "above_ma20": false,
                 "above_ma120": false,
                 "bull_bear": "bear"
               }
@@ -108,10 +108,10 @@
           "name": "控制 IC / IC 設計",
           "summary": {
             "bull_bear": "bear",
-            "cmf_20": -0.2034,
+            "cmf_20": -0.239,
             "breadth_20": 0.3333,
             "breadth_120": 0.0,
-            "avg_drawdown": 0.4402,
+            "avg_drawdown": 0.4597,
             "stock_count": 3
           },
           "stocks": [
@@ -120,12 +120,12 @@
               "name": "群聯",
               "ticker": "8299.TWO",
               "indicators": {
-                "close": 1750.0,
-                "ma20": 1622.25,
-                "ma120": 1966.16,
+                "close": 1645.0,
+                "ma20": 1617.25,
+                "ma120": 1954.86,
                 "high_1y": 2859.12,
-                "drawdown": 0.3879,
-                "cmf_20": -0.191,
+                "drawdown": 0.4246,
+                "cmf_20": -0.2338,
                 "above_ma20": true,
                 "above_ma120": false,
                 "bull_bear": "bear"
@@ -136,12 +136,12 @@
               "name": "晶豪科",
               "ticker": "3006.TW",
               "indicators": {
-                "close": 200.0,
-                "ma20": 204.75,
-                "ma120": 241.08,
+                "close": 198.0,
+                "ma20": 201.62,
+                "ma120": 240.69,
                 "high_1y": 312.0,
-                "drawdown": 0.359,
-                "cmf_20": -0.2557,
+                "drawdown": 0.3654,
+                "cmf_20": -0.2419,
                 "above_ma20": false,
                 "above_ma120": false,
                 "bull_bear": "bear"
@@ -152,12 +152,12 @@
               "name": "愛普",
               "ticker": "6531.TW",
               "indicators": {
-                "close": 504.0,
-                "ma20": 584.42,
-                "ma120": 840.78,
+                "close": 485.5,
+                "ma20": 560.7,
+                "ma120": 833.66,
                 "high_1y": 1181.89,
-                "drawdown": 0.5736,
-                "cmf_20": -0.1634,
+                "drawdown": 0.5892,
+                "cmf_20": -0.2414,
                 "above_ma20": false,
                 "above_ma120": false,
                 "bull_bear": "bear"
@@ -170,10 +170,10 @@
           "name": "模組廠",
           "summary": {
             "bull_bear": "bear",
-            "cmf_20": -0.1123,
+            "cmf_20": -0.1272,
             "breadth_20": 0.0,
             "breadth_120": 0.0,
-            "avg_drawdown": 0.4105,
+            "avg_drawdown": 0.4187,
             "stock_count": 5
           },
           "stocks": [
@@ -183,11 +183,11 @@
               "ticker": "3260.TWO",
               "indicators": {
                 "close": 269.0,
-                "ma20": 274.68,
-                "ma120": 357.79,
+                "ma20": 271.3,
+                "ma120": 355.61,
                 "high_1y": 485.12,
                 "drawdown": 0.4455,
-                "cmf_20": -0.0993,
+                "cmf_20": -0.0903,
                 "above_ma20": false,
                 "above_ma120": false,
                 "bull_bear": "bear"
@@ -198,12 +198,12 @@
               "name": "創見",
               "ticker": "2451.TW",
               "indicators": {
-                "close": 228.0,
-                "ma20": 231.95,
-                "ma120": 270.27,
+                "close": 222.0,
+                "ma20": 230.88,
+                "ma120": 269.02,
                 "high_1y": 348.93,
-                "drawdown": 0.3466,
-                "cmf_20": 0.1072,
+                "drawdown": 0.3638,
+                "cmf_20": 0.132,
                 "above_ma20": false,
                 "above_ma120": false,
                 "bull_bear": "bear"
@@ -214,12 +214,12 @@
               "name": "宜鼎",
               "ticker": "5289.TWO",
               "indicators": {
-                "close": 804.0,
-                "ma20": 851.9,
-                "ma120": 1274.87,
+                "close": 781.0,
+                "ma20": 832.7,
+                "ma120": 1256.79,
                 "high_1y": 1928.79,
-                "drawdown": 0.5832,
-                "cmf_20": -0.1645,
+                "drawdown": 0.5951,
+                "cmf_20": -0.2417,
                 "above_ma20": false,
                 "above_ma120": false,
                 "bull_bear": "bear"
@@ -230,12 +230,12 @@
               "name": "十銓",
               "ticker": "4967.TW",
               "indicators": {
-                "close": 224.5,
-                "ma20": 239.8,
-                "ma120": 254.69,
+                "close": 221.5,
+                "ma20": 235.88,
+                "ma120": 253.95,
                 "high_1y": 294.96,
-                "drawdown": 0.2389,
-                "cmf_20": -0.2703,
+                "drawdown": 0.249,
+                "cmf_20": -0.3418,
                 "above_ma20": false,
                 "above_ma120": false,
                 "bull_bear": "bear"
@@ -246,12 +246,12 @@
               "name": "宇瞻",
               "ticker": "8271.TW",
               "indicators": {
-                "close": 143.0,
-                "ma20": 150.72,
-                "ma120": 194.51,
+                "close": 142.5,
+                "ma20": 148.4,
+                "ma120": 193.52,
                 "high_1y": 254.54,
-                "drawdown": 0.4382,
-                "cmf_20": -0.1348,
+                "drawdown": 0.4402,
+                "cmf_20": -0.0943,
                 "above_ma20": false,
                 "above_ma120": false,
                 "bull_bear": "bear"
@@ -264,10 +264,10 @@
           "name": "封裝測試",
           "summary": {
             "bull_bear": "bear",
-            "cmf_20": -0.2707,
+            "cmf_20": -0.3018,
             "breadth_20": 0.0,
             "breadth_120": 0.0,
-            "avg_drawdown": 0.4879,
+            "avg_drawdown": 0.4858,
             "stock_count": 2
           },
           "stocks": [
@@ -276,12 +276,12 @@
               "name": "力成",
               "ticker": "6239.TW",
               "indicators": {
-                "close": 199.5,
-                "ma20": 215.32,
-                "ma120": 271.73,
+                "close": 202.0,
+                "ma20": 212.1,
+                "ma120": 269.62,
                 "high_1y": 371.68,
-                "drawdown": 0.4632,
-                "cmf_20": -0.3489,
+                "drawdown": 0.4565,
+                "cmf_20": -0.4065,
                 "above_ma20": false,
                 "above_ma120": false,
                 "bull_bear": "bear"
@@ -292,12 +292,12 @@
               "name": "華東",
               "ticker": "8110.TW",
               "indicators": {
-                "close": 30.85,
-                "ma20": 33.09,
-                "ma120": 44.22,
+                "close": 30.7,
+                "ma20": 32.42,
+                "ma120": 43.8,
                 "high_1y": 63.3,
-                "drawdown": 0.5126,
-                "cmf_20": -0.1924,
+                "drawdown": 0.515,
+                "cmf_20": -0.1972,
                 "above_ma20": false,
                 "above_ma120": false,
                 "bull_bear": "bear"
@@ -308,10 +308,10 @@
       ],
       "summary": {
         "bull_bear": "bear",
-        "cmf_20": -0.1617,
-        "breadth_20": 0.1538,
+        "cmf_20": -0.1851,
+        "breadth_20": 0.0769,
         "breadth_120": 0.0,
-        "avg_drawdown": 0.4493,
+        "avg_drawdown": 0.4625,
         "stock_count": 13
       }
     },
@@ -325,10 +325,10 @@
           "name": "半導體矽晶圓",
           "summary": {
             "bull_bear": "bear",
-            "cmf_20": -0.1389,
+            "cmf_20": -0.185,
             "breadth_20": 0.0,
             "breadth_120": 0.0,
-            "avg_drawdown": 0.6133,
+            "avg_drawdown": 0.6134,
             "stock_count": 4
           },
           "stocks": [
@@ -337,12 +337,12 @@
               "name": "環球晶",
               "ticker": "6488.TWO",
               "indicators": {
-                "close": 533.0,
-                "ma20": 551.4,
-                "ma120": 919.12,
+                "close": 530.0,
+                "ma20": 542.6,
+                "ma120": 911.48,
                 "high_1y": 1509.17,
-                "drawdown": 0.6468,
-                "cmf_20": -0.0624,
+                "drawdown": 0.6488,
+                "cmf_20": -0.193,
                 "above_ma20": false,
                 "above_ma120": false,
                 "bull_bear": "bear"
@@ -353,12 +353,12 @@
               "name": "中美晶",
               "ticker": "5483.TWO",
               "indicators": {
-                "close": 140.0,
-                "ma20": 145.5,
-                "ma120": 181.98,
+                "close": 142.0,
+                "ma20": 143.68,
+                "ma120": 181.47,
                 "high_1y": 275.03,
-                "drawdown": 0.491,
-                "cmf_20": -0.1464,
+                "drawdown": 0.4837,
+                "cmf_20": -0.1658,
                 "above_ma20": false,
                 "above_ma120": false,
                 "bull_bear": "bear"
@@ -369,12 +369,12 @@
               "name": "台勝科",
               "ticker": "3532.TW",
               "indicators": {
-                "close": 184.5,
-                "ma20": 223.3,
-                "ma120": 363.67,
+                "close": 181.5,
+                "ma20": 211.35,
+                "ma120": 360.46,
                 "high_1y": 523.0,
-                "drawdown": 0.6472,
-                "cmf_20": -0.1642,
+                "drawdown": 0.653,
+                "cmf_20": -0.1575,
                 "above_ma20": false,
                 "above_ma120": false,
                 "bull_bear": "bear"
@@ -386,11 +386,11 @@
               "ticker": "6182.TWO",
               "indicators": {
                 "close": 62.9,
-                "ma20": 69.75,
-                "ma120": 108.38,
+                "ma20": 67.76,
+                "ma120": 107.73,
                 "high_1y": 189.5,
                 "drawdown": 0.6681,
-                "cmf_20": -0.1824,
+                "cmf_20": -0.2235,
                 "above_ma20": false,
                 "above_ma120": false,
                 "bull_bear": "bear"
@@ -403,10 +403,10 @@
           "name": "化合物半導體 / 磊晶",
           "summary": {
             "bull_bear": "bear",
-            "cmf_20": -0.1921,
+            "cmf_20": -0.263,
             "breadth_20": 0.0,
             "breadth_120": 0.0,
-            "avg_drawdown": 0.5435,
+            "avg_drawdown": 0.5482,
             "stock_count": 2
           },
           "stocks": [
@@ -415,12 +415,12 @@
               "name": "嘉晶",
               "ticker": "3016.TW",
               "indicators": {
-                "close": 87.2,
-                "ma20": 99.59,
-                "ma120": 118.46,
+                "close": 84.9,
+                "ma20": 96.07,
+                "ma120": 117.87,
                 "high_1y": 195.0,
-                "drawdown": 0.5528,
-                "cmf_20": -0.1161,
+                "drawdown": 0.5646,
+                "cmf_20": -0.2438,
                 "above_ma20": false,
                 "above_ma120": false,
                 "bull_bear": "bear"
@@ -431,12 +431,12 @@
               "name": "漢磊",
               "ticker": "3707.TWO",
               "indicators": {
-                "close": 46.8,
-                "ma20": 50.92,
-                "ma120": 66.75,
+                "close": 47.05,
+                "ma20": 49.62,
+                "ma120": 66.19,
                 "high_1y": 100.5,
-                "drawdown": 0.5343,
-                "cmf_20": -0.2681,
+                "drawdown": 0.5318,
+                "cmf_20": -0.2822,
                 "above_ma20": false,
                 "above_ma120": false,
                 "bull_bear": "bear"
@@ -447,10 +447,10 @@
       ],
       "summary": {
         "bull_bear": "bear",
-        "cmf_20": -0.1566,
+        "cmf_20": -0.211,
         "breadth_20": 0.0,
         "breadth_120": 0.0,
-        "avg_drawdown": 0.59,
+        "avg_drawdown": 0.5917,
         "stock_count": 6
       }
     },
@@ -464,10 +464,10 @@
           "name": "整合 / MLCC",
           "summary": {
             "bull_bear": "bear",
-            "cmf_20": -0.2765,
-            "breadth_20": 0.3333,
+            "cmf_20": -0.3136,
+            "breadth_20": 0.0,
             "breadth_120": 0.0,
-            "avg_drawdown": 0.6278,
+            "avg_drawdown": 0.6444,
             "stock_count": 3
           },
           "stocks": [
@@ -476,12 +476,12 @@
               "name": "國巨",
               "ticker": "2327.TW",
               "indicators": {
-                "close": 360.5,
-                "ma20": 364.3,
-                "ma120": 606.3,
+                "close": 356.0,
+                "ma20": 357.95,
+                "ma120": 596.5,
                 "high_1y": 1140.0,
-                "drawdown": 0.6838,
-                "cmf_20": -0.2704,
+                "drawdown": 0.6877,
+                "cmf_20": -0.2714,
                 "above_ma20": false,
                 "above_ma120": false,
                 "bull_bear": "bear"
@@ -492,12 +492,12 @@
               "name": "華新科",
               "ticker": "2492.TW",
               "indicators": {
-                "close": 235.0,
-                "ma20": 237.9,
-                "ma120": 337.29,
+                "close": 228.5,
+                "ma20": 232.05,
+                "ma120": 333.3,
                 "high_1y": 613.74,
-                "drawdown": 0.6171,
-                "cmf_20": -0.3382,
+                "drawdown": 0.6277,
+                "cmf_20": -0.3354,
                 "above_ma20": false,
                 "above_ma120": false,
                 "bull_bear": "bear"
@@ -508,13 +508,13 @@
               "name": "禾伸堂",
               "ticker": "3026.TW",
               "indicators": {
-                "close": 419.5,
-                "ma20": 418.3,
-                "ma120": 678.42,
+                "close": 384.0,
+                "ma20": 403.65,
+                "ma120": 671.2,
                 "high_1y": 1005.0,
-                "drawdown": 0.5826,
-                "cmf_20": -0.2208,
-                "above_ma20": true,
+                "drawdown": 0.6179,
+                "cmf_20": -0.3339,
+                "above_ma20": false,
                 "above_ma120": false,
                 "bull_bear": "bear"
               }
@@ -526,10 +526,10 @@
           "name": "晶片電阻 / 保護元件",
           "summary": {
             "bull_bear": "bear",
-            "cmf_20": -0.2139,
+            "cmf_20": -0.2534,
             "breadth_20": 0.0,
             "breadth_120": 0.0,
-            "avg_drawdown": 0.5591,
+            "avg_drawdown": 0.5508,
             "stock_count": 3
           },
           "stocks": [
@@ -538,12 +538,12 @@
               "name": "大毅",
               "ticker": "2478.TW",
               "indicators": {
-                "close": 83.4,
-                "ma20": 88.86,
-                "ma120": 131.64,
+                "close": 84.2,
+                "ma20": 87.12,
+                "ma120": 129.8,
                 "high_1y": 239.33,
-                "drawdown": 0.6515,
-                "cmf_20": -0.3353,
+                "drawdown": 0.6482,
+                "cmf_20": -0.359,
                 "above_ma20": false,
                 "above_ma120": false,
                 "bull_bear": "bear"
@@ -554,12 +554,12 @@
               "name": "興勤",
               "ticker": "2428.TW",
               "indicators": {
-                "close": 151.5,
-                "ma20": 162.0,
-                "ma120": 240.89,
+                "close": 155.5,
+                "ma20": 158.22,
+                "ma120": 238.67,
                 "high_1y": 335.46,
-                "drawdown": 0.5484,
-                "cmf_20": -0.1448,
+                "drawdown": 0.5365,
+                "cmf_20": -0.1168,
                 "above_ma20": false,
                 "above_ma120": false,
                 "bull_bear": "bear"
@@ -570,12 +570,12 @@
               "name": "光頡",
               "ticker": "3624.TWO",
               "indicators": {
-                "close": 91.5,
-                "ma20": 99.28,
-                "ma120": 113.95,
+                "close": 93.2,
+                "ma20": 97.28,
+                "ma120": 113.25,
                 "high_1y": 175.05,
-                "drawdown": 0.4773,
-                "cmf_20": -0.1615,
+                "drawdown": 0.4676,
+                "cmf_20": -0.2843,
                 "above_ma20": false,
                 "above_ma120": false,
                 "bull_bear": "bear"
@@ -588,10 +588,10 @@
           "name": "電感 / 射頻元件",
           "summary": {
             "bull_bear": "bear",
-            "cmf_20": -0.2735,
+            "cmf_20": -0.241,
             "breadth_20": 0.3333,
             "breadth_120": 0.0,
-            "avg_drawdown": 0.5421,
+            "avg_drawdown": 0.5428,
             "stock_count": 3
           },
           "stocks": [
@@ -600,12 +600,12 @@
               "name": "臺慶科",
               "ticker": "3357.TWO",
               "indicators": {
-                "close": 151.5,
-                "ma20": 160.0,
-                "ma120": 214.53,
+                "close": 157.5,
+                "ma20": 158.3,
+                "ma120": 212.08,
                 "high_1y": 342.11,
-                "drawdown": 0.5572,
-                "cmf_20": -0.0876,
+                "drawdown": 0.5396,
+                "cmf_20": -0.0511,
                 "above_ma20": false,
                 "above_ma120": false,
                 "bull_bear": "bear"
@@ -616,12 +616,12 @@
               "name": "佳邦",
               "ticker": "6284.TWO",
               "indicators": {
-                "close": 60.7,
-                "ma20": 58.32,
-                "ma120": 77.12,
+                "close": 59.7,
+                "ma20": 57.98,
+                "ma120": 76.46,
                 "high_1y": 121.66,
-                "drawdown": 0.5011,
-                "cmf_20": -0.3108,
+                "drawdown": 0.5093,
+                "cmf_20": -0.3039,
                 "above_ma20": true,
                 "above_ma120": false,
                 "bull_bear": "bear"
@@ -632,12 +632,12 @@
               "name": "鈞寶",
               "ticker": "6155.TW",
               "indicators": {
-                "close": 42.15,
-                "ma20": 46.92,
-                "ma120": 62.22,
+                "close": 41.05,
+                "ma20": 45.21,
+                "ma120": 61.45,
                 "high_1y": 97.59,
-                "drawdown": 0.5681,
-                "cmf_20": -0.4221,
+                "drawdown": 0.5794,
+                "cmf_20": -0.3679,
                 "above_ma20": false,
                 "above_ma120": false,
                 "bull_bear": "bear"
@@ -650,10 +650,10 @@
           "name": "電解電容 / 固態電容",
           "summary": {
             "bull_bear": "bear",
-            "cmf_20": -0.2089,
+            "cmf_20": -0.2036,
             "breadth_20": 0.0,
             "breadth_120": 0.0,
-            "avg_drawdown": 0.6832,
+            "avg_drawdown": 0.687,
             "stock_count": 3
           },
           "stocks": [
@@ -662,12 +662,12 @@
               "name": "鈺邦",
               "ticker": "6449.TW",
               "indicators": {
-                "close": 126.0,
-                "ma20": 134.68,
-                "ma120": 233.9,
+                "close": 120.5,
+                "ma20": 130.85,
+                "ma120": 228.67,
                 "high_1y": 458.46,
-                "drawdown": 0.7252,
-                "cmf_20": -0.2727,
+                "drawdown": 0.7372,
+                "cmf_20": -0.2613,
                 "above_ma20": false,
                 "above_ma120": false,
                 "bull_bear": "bear"
@@ -678,12 +678,12 @@
               "name": "立隆電",
               "ticker": "2472.TW",
               "indicators": {
-                "close": 140.0,
-                "ma20": 147.5,
-                "ma120": 237.73,
+                "close": 139.5,
+                "ma20": 144.18,
+                "ma120": 234.06,
                 "high_1y": 446.72,
-                "drawdown": 0.6866,
-                "cmf_20": -0.2166,
+                "drawdown": 0.6877,
+                "cmf_20": -0.2088,
                 "above_ma20": false,
                 "above_ma120": false,
                 "bull_bear": "bear"
@@ -694,12 +694,12 @@
               "name": "凱美",
               "ticker": "2375.TW",
               "indicators": {
-                "close": 83.4,
-                "ma20": 87.02,
-                "ma120": 129.79,
+                "close": 83.8,
+                "ma20": 85.48,
+                "ma120": 128.13,
                 "high_1y": 230.24,
-                "drawdown": 0.6378,
-                "cmf_20": -0.1373,
+                "drawdown": 0.636,
+                "cmf_20": -0.1406,
                 "above_ma20": false,
                 "above_ma120": false,
                 "bull_bear": "bear"
@@ -712,10 +712,10 @@
           "name": "材料 / 通路",
           "summary": {
             "bull_bear": "bear",
-            "cmf_20": -0.2891,
+            "cmf_20": -0.3024,
             "breadth_20": 0.0,
             "breadth_120": 0.0,
-            "avg_drawdown": 0.6098,
+            "avg_drawdown": 0.6165,
             "stock_count": 2
           },
           "stocks": [
@@ -724,12 +724,12 @@
               "name": "信昌電",
               "ticker": "6173.TWO",
               "indicators": {
-                "close": 163.5,
-                "ma20": 171.32,
-                "ma120": 249.06,
+                "close": 159.0,
+                "ma20": 165.9,
+                "ma120": 246.52,
                 "high_1y": 369.68,
-                "drawdown": 0.5577,
-                "cmf_20": -0.3269,
+                "drawdown": 0.5699,
+                "cmf_20": -0.3544,
                 "above_ma20": false,
                 "above_ma120": false,
                 "bull_bear": "bear"
@@ -740,12 +740,12 @@
               "name": "日電貿",
               "ticker": "3090.TW",
               "indicators": {
-                "close": 115.0,
-                "ma20": 116.83,
-                "ma120": 178.22,
+                "close": 114.5,
+                "ma20": 114.65,
+                "ma120": 175.59,
                 "high_1y": 340.0,
-                "drawdown": 0.6618,
-                "cmf_20": -0.2513,
+                "drawdown": 0.6632,
+                "cmf_20": -0.2505,
                 "above_ma20": false,
                 "above_ma120": false,
                 "bull_bear": "bear"
@@ -756,10 +756,10 @@
       ],
       "summary": {
         "bull_bear": "bear",
-        "cmf_20": -0.2497,
-        "breadth_20": 0.1429,
+        "cmf_20": -0.26,
+        "breadth_20": 0.0714,
         "breadth_120": 0.0,
-        "avg_drawdown": 0.604,
+        "avg_drawdown": 0.6077,
         "stock_count": 14
       }
     }
